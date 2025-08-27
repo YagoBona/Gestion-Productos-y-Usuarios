@@ -1,0 +1,44 @@
+# Node
+node_modules/
+.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build
+build/
+dist/
+
+# React
+frontend/build/
+frontend/node_modules/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Coverage
+coverage/
+
+# Misc
+*.swp
+*.swo
+
+# Windows
+*.exe
+*.dll
+*.db
+
+# IDE
+.idea/
+*.iml
+
+# Python (if any)
+__pycache__/
+*.pyc
